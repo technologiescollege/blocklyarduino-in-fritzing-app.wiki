@@ -1,1 +1,1 @@
-<iframe title="Blockly@rduino dans Fritzing" width="560" height="315" src="https://tube-sciences-technologies.apps.education.fr/videos/embed/iLSF6fYpLEkXyHi9FjHNkR" style="border: 0px;" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+`<iframe title="Blockly@rduino dans Fritzing" width="560" height="315" src="https://tube-sciences-technologies.apps.education.fr/videos/embed/iLSF6fYpLEkXyHi9FjHNkR" style="border: 0px;" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>`
